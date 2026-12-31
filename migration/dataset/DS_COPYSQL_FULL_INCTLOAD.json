@@ -1,0 +1,17 @@
+{
+	"name": "DS_COPYSQL_FULL_INCTLOAD",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_Parent_SqlServer_DW",
+			"type": "LinkedServiceReference",
+			"parameters": {
+				"schemaname": "@pipeline().parameters.TableSchema",
+				"tablename": "@pipeline().parameters.TableName"
+			}
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

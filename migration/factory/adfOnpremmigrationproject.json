@@ -1,0 +1,16 @@
+{
+	"name": "adfOnpremmigrationproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4f8cdc2e-042f-42ec-8892-fbbfa3334be4",
+		"tenantId": "0bd8849d-d7da-432d-b22a-1cc113a1d7aa"
+	}
+}
