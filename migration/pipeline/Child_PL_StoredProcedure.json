@@ -1,0 +1,47 @@
+{
+	"name": "Child_PL_StoredProcedure",
+	"properties": {
+		"activities": [
+			{
+				"name": "Child_PL_StoredProcedure",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[UpdateWatermark1]",
+					"storedProcedureParameters": {
+						"TableName": {
+							"value": "@pipeline().parameters.TableName",
+							"type": "String"
+						},
+						"TableSchema": {
+							"value": "@pipeline().parameters.TableSchema",
+							"type": "String"
+						},
+						"WatermarkColumn": {
+							"value": "@pipeline().parameters.WatermarkColumn",
+							"type": "String"
+						}
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "LS_OnPrem_SqlServer_DW",
+					"type": "LinkedServiceReference",
+					"parameters": {
+						"TableName": "@pipeline().parameters.TableName",
+						"TableSchema": "@pipeline().parameters.TableSchema",
+						"WatermarkColumn": "@pipeline().parameters.WatermarkColumn"
+					}
+				}
+			}
+		],
+		"annotations": []
+	}
+}

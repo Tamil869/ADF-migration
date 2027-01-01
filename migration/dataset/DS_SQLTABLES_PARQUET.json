@@ -1,0 +1,24 @@
+{
+	"name": "DS_SQLTABLES_PARQUET",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SQLTABLES_PARQUET",
+			"type": "LinkedServiceReference",
+			"parameters": {
+				"Table_Name": "@pipeline().parameters.TableName"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "@concat(dataset().Table_Name,'_',formatDateTime(utcNow(),'yyyyMMddHHmmss'),'.parquet')",
+				"folderPath": "@concat(dataset().Table_Name,'/',formatDateTime(utcNow(),'yyyy/MM/dd’))",
+				"fileSystem": "retaildw"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}
