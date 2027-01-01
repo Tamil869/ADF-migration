@@ -20,7 +20,7 @@
 			"trustServerCertificate": true,
 			"authenticationType": "SQL",
 			"userName": "TAMILENIYANS",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI0YjhhMDNjMy0zNWRiLTRmYmUtYTgwNy0wMDZhMmYxYTRjNTEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI4YmFjNWRjNS1kNDI0LTQxMjEtYmU2MS0wMDNkYTdhMzg5OGQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "integrationRuntime2",
